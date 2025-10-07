@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+        <div class="nav-links">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div id="particles-js"></div>
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-right">
+                <h1>Anikesh Ghosh</h1>
+                <div class="typing-container">
+                    <span class="static-text">I'm a </span>
+                    <span class="dynamic-text"></span>
+                </div>
+                <p>Crafting beautiful and intelligent solutions</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="cta-primary">Contact Me</a>
+                    <a href="Anikesh New Resume.pdf" class="cta-secondary">Download Resume</a>
+                </div>
+            </div>
+            <div class="profile-container" data-aos="fade-left">
+                <div class="profile-wrapper">
+                    <img src="profile.png" alt="Anikesh Ghosh" class="profile-picture">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title gradient-text" data-aos="fade-up">About Me</h2>
+        <div class="about-container" data-aos="fade-up">
+            <div class="about-card">
+                <div class="about-header">
+                    <div class="about-avatar">
+                        <img src="profile.png" alt="Anikesh Ghosh">
+                    </div>
+                    <h3>Anikesh Ghosh</h3>
+                    <p class="about-title">Web Developer</p>
+                </div>
+                <div class="about-details">
+                    <div class="about-detail">
+                        <div class="detail-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="detail-text">
+                            <p>Email</p>
+                            <p class="detail-value">your.email@example.com</p>
+                        </div>
+                    </div>
+                    <div class="about-detail">
+                        <div class="detail-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="detail-text">
+                            <p>Phone</p>
+                            <p class="detail-value">+1 (123) 456-7890</p>
+                        </div>
+                    </div>
+                    <div class="about-detail">
+                        <div class="detail-icon">
+                            <i class="fas fa-calendar"></i>
+                        </div>
+                        <div class="detail-text">
+                            <p>Birthday</p>
+                            <p class="detail-value">January 1, 2000</p>
+                        </div>
+                    </div>
+                    <div class="about-detail">
+                        <div class="detail-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="detail-text">
+                            <p>Location</p>
+                            <p class="detail-value">Your City, Country</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-social">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="interests-container">
+                <h3 class="interests-title">Areas of Interest</h3>
+                <div class="interests-grid">
+                    <div class="interest-card" data-tilt>
+                        <div class="interest-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Creating responsive and dynamic web applications</p>
+                    </div>
+                    <div class="interest-card" data-tilt>
+                        <div class="interest-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Natural Language Processing</h3>
+                        <p>Building intelligent text processing systems</p>
+                    </div>
+                    <div class="interest-card" data-tilt>
+                        <div class="interest-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>Machine Learning</h3>
+                        <p>Developing AI models and algorithms</p>
+                    </div>
+                    <div class="interest-card" data-tilt>
+                        <div class="interest-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3>Computer Vision</h3>
+                        <p>Processing and analyzing visual information</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+<section id="education" class="education">
+    <h2 class="section-title" data-aos="fade-up">Education</h2>
+    <div class="education-timeline">
+        <div class="education-item" data-aos="fade-right">
+            <div class="education-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="education-content">
+                <h3>Bachelor of Technology</h3>
+                <h4>Computer Science & Engineering</h4>
+                <p class="education-school">Techno International New Town</p>
+                <p class="education-year">2023 - 2027</p>
+                <p class="education-description">Relevant coursework in Data Structures, Algorithms,Software Engineering, Operating System, Computer Network, and Database Management Systems.</p>
+            </div>
+        </div>
+
+        <div class="education-item" data-aos="fade-left">
+            <div class="education-icon">
+                <i class="fas fa-school"></i>
+            </div>
+            <div class="education-content">
+                <h3>Higher Secondary Education</h3>
+                <h4>Science & Mathematics</h4>
+                <p class="education-school">Budbud Mahakali High School</p>
+                <p class="education-year">2020 - 2022</p>
+                <p class="education-description">Focused on Physics, Chemistry, Mathematics, and Biology</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2 class="section-title" data-aos="fade-up">My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card" data-aos="fade-up" data-tilt>
+                <div class="project-image">
+                    <img src="https://via.placeholder.com/400x300" alt="Project 1">
+                </div>
+                <div class="project-info">
+                    <h3>Project One</h3>
+                    <p>A responsive web application built with HTML, CSS, and JavaScript.</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card" data-aos="fade-up" data-tilt>
+                <div class="project-image">
+                    <img src="https://via.placeholder.com/400x300" alt="Project 2">
+                </div>
+                <div class="project-info">
+                    <h3>Project Two</h3>
+                    <p>An interactive dashboard with dynamic data visualization.</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h2 class="section-title" data-aos="fade-up">Skills</h2>
+        <div class="skills-container" data-aos="fade-up">
+            <div class="skills-grid">
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon python">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon c">
+                        <span>C</span>
+                    </div>
+                    <h3>C</h3>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon javascript">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon java">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <h3>Java</h3>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon html">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML</h3>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon css">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS</h3>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon node">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <h3>Node.js</h3>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon react">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>React.js</h3>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon bootstrap">
+                        <i class="fab fa-bootstrap"></i>
+                    </div>
+                    <h3>Bootstrap</h3>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon database">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>MongoDB</h3>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon mysql">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>MySQL</h3>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon git">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3>Git</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title" data-aos="fade-up">Contact Me</h2>
+        <div class="contact-container" data-aos="fade-up">
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" required>
+                    <label for="name">Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" required>
+                    <label for="email">Email</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" required></textarea>
+                    <label for="message">Message</label>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p>&copy; 2023 Anikesh Ghosh. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/vanilla-tilt@1.7.0/dist/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
